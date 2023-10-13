@@ -1,7 +1,45 @@
 # Instalación de JAVA y Python 
+![java y python](https://res.cloudinary.com/practicaldev/image/fetch/s--ZIQedmkC--/c_imagga_scale,f_auto,fl_progressive,h_420,q_auto,w_1000/https://thepracticaldev.s3.amazonaws.com/i/wc4gxr87756uq7sxhi6h.png)
 ## Instalación de Lenguaje Java
+![java-2](https://github.com/franciscoTG/TALLER-0001/assets/147663854/c140a596-7e54-4c27-bee7-9fe260d1ee48)
+![java-1](https://github.com/franciscoTG/TALLER-0001/assets/147663854/e83a54b8-eec3-4c39-8875-e80a64d816ad)
+![java0](https://github.com/franciscoTG/TALLER-0001/assets/147663854/5292c449-dc64-4e08-b143-47f8faa1488e)
 ## Instalación de Java 
+![java1](https://github.com/franciscoTG/TALLER-0001/assets/147663854/6af9b18b-2f2d-4909-87b4-45287a733591)
+![java2](https://github.com/franciscoTG/TALLER-0001/assets/147663854/b3e8baf5-d6bf-40ce-8758-261c9f402f49)
+![java3](https://github.com/franciscoTG/TALLER-0001/assets/147663854/9247d97b-54c1-4d40-aa51-ebdca1b3d218)
+![java4](https://github.com/franciscoTG/TALLER-0001/assets/147663854/46303f33-01d8-473e-9eb2-d4f288b7d12d)
+![java5](https://github.com/franciscoTG/TALLER-0001/assets/147663854/a4d86502-8218-423f-aa3d-84775b927e58)
+![java6](https://github.com/franciscoTG/TALLER-0001/assets/147663854/5e9cd65f-7892-42bf-a8cf-2cd0ec1a0a1e)
 ## Instalación de NetBeans
+![Neatbeans](https://www.jrebel.com/sites/default/files/image/2021-09/social-blog-netbeans-updates%20%281%29.jpg)
+![neatbeans1](https://github.com/franciscoTG/TALLER-0001/assets/147663854/98e9c5fe-26be-4c69-9b70-1bb80c7551ce)
+![neatbeans2](https://github.com/franciscoTG/TALLER-0001/assets/147663854/47fa59fe-71ef-4934-8d0f-e0dcb6675028)
+![neatbeans3](https://github.com/franciscoTG/TALLER-0001/assets/147663854/e05ea54b-4369-4a3c-aadf-8b4f481a021a)
+![neatbeans4](https://github.com/franciscoTG/TALLER-0001/assets/147663854/25bdb386-3da2-48c6-8985-89b16c8a1495)
+![neatbeans5](https://github.com/franciscoTG/TALLER-0001/assets/147663854/c2c6f490-39e6-49ad-b78c-093242399fb7)
+![neatbeans6](https://github.com/franciscoTG/TALLER-0001/assets/147663854/3af516be-98ab-444a-a4dd-1372cf40cdf3)
+![neatbeans7](https://github.com/franciscoTG/TALLER-0001/assets/147663854/5281054a-f224-4152-ba6d-470bacb7a20c)
+![neatbeans8](https://github.com/franciscoTG/TALLER-0001/assets/147663854/11b4d000-9b72-4460-aab1-adc4b620d386)
+![neatbeans9](https://github.com/franciscoTG/TALLER-0001/assets/147663854/629327e8-c248-4990-abba-6b1d8876fb42)
+![neatbeans10](https://github.com/franciscoTG/TALLER-0001/assets/147663854/cbd21787-add2-4942-b96d-0994384aee6f)
 # Instalación de Lenguaje Python
+![Python](https://cms.rootstack.com/sites/default/files/inline-images/Python-Symbol_0.png)
+![python0](https://github.com/franciscoTG/TALLER-0001/assets/147663854/d0d88560-3db0-4bf3-b060-097745bebaf5)
+![python1](https://github.com/franciscoTG/TALLER-0001/assets/147663854/5490ab82-6a41-4b3b-abd5-4752e3a67b20)
 ## Instalación de Python
+![python2](https://github.com/franciscoTG/TALLER-0001/assets/147663854/c4b1a5f1-07f5-436e-8373-a9a69032c965)
+![python3](https://github.com/franciscoTG/TALLER-0001/assets/147663854/83f3d8f9-4572-4aee-a36c-b317ca6b2b58)
+![python4](https://github.com/franciscoTG/TALLER-0001/assets/147663854/5897ca83-77f2-4556-98de-7e01fbc90561)
+![python5](https://github.com/franciscoTG/TALLER-0001/assets/147663854/c3d45265-4aab-4d16-9dcf-062bb417647b)
+![python6](https://github.com/franciscoTG/TALLER-0001/assets/147663854/8625e529-7cb8-4d35-8c22-1b5a9fc20d22)
+
 ## Instalación de SublimeText
+![Sublimetext](https://repository-images.githubusercontent.com/552086961/8f8a43e1-cf63-4ab2-8486-c686c7ef67d9)
+![sublimetext1](https://github.com/franciscoTG/TALLER-0001/assets/147663854/7d90ede4-c2a9-4627-9a8c-58ca89052d30)
+![sublimetext2](https://github.com/franciscoTG/TALLER-0001/assets/147663854/3127c2b2-be76-4171-afd6-67f433a8f46e)
+![sublimetext3](https://github.com/franciscoTG/TALLER-0001/assets/147663854/dc455072-e8e9-492d-a8fc-c7dbbd3f010d)
+![sublimetext4](https://github.com/franciscoTG/TALLER-0001/assets/147663854/db0abf12-5538-4f44-b8f2-7099a3750007)
+![sublimetext5](https://github.com/franciscoTG/TALLER-0001/assets/147663854/af67f093-f04c-44dd-8a27-46c8daaf9cac)
+![sublimetext6](https://github.com/franciscoTG/TALLER-0001/assets/147663854/c0c0b4f7-1f45-43ff-84c9-27e2c3188ccc)
+![sublimetext7](https://github.com/franciscoTG/TALLER-0001/assets/147663854/731c0ec8-2843-4926-a898-fa3110f2cd61)
